@@ -1,0 +1,3 @@
+Willkommen im .github Repository der Lehrveranstaltung **Musikalische Quellen in der digitalen Welt**.
+
+[https://www.plus.ac.at/kunst-musik-und-tanzwissenschaft/abteilung-musik-und-tanzwissenschaft/die-abteilung/personen/wissenschaftliches-personal/andrea-lindmayr-brandl-univ-prof-dr-mag-art/](https://www.plus.ac.at/kunst-musik-und-tanzwissenschaft/abteilung-musik-und-tanzwissenschaft/die-abteilung/personen/wissenschaftliches-personal/andrea-lindmayr-brandl-univ-prof-dr-mag-art/)
